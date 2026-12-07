@@ -1,5 +1,7 @@
 # Amazon India Business Intelligence Dashboard
 
+**Live Demo:** https://amazon-india-dashboard-ten.vercel.app
+
 An interactive, educational Business Intelligence (BI) web application designed to help students and analysts transform e-commerce transaction data into executive KPIs, multi-dimensional charts, geographic insights, and scenario-based management recommendations.
 
 > **Educational & Data Disclaimer:** This is an independent educational project inspired by e-commerce analytics workflows and is **not affiliated with or endorsed by Amazon**. The preloaded 3,000-order FY 2025 dataset is **synthetically generated** using a deterministic algorithm (`src/data/generateDataset.ts`) and does not represent actual Amazon India financial or operational performance.
